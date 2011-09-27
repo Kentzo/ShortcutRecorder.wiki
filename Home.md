@@ -1,1 +1,1 @@
-Welcome to the ShortcutRecorder wiki!
+[Usage of pause and resume methods of PTHotKeyCenter](https://github.com/Kentzo/ShortcutRecorder/wiki/Usage-of-pause-and-resume-methods-of-PTHotKeyCenter)
