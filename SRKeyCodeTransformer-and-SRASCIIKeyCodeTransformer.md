@@ -1,0 +1,2 @@
+Both classes are responsible for transform and reverse transform (when possible) of key code into string.
+If you're going to register instance of either class via `+[NSValueTransformer setValueTransformer:forName:]` in order to reuse it from Interface Builder, use `+sharedTransformer` to get the instance.
