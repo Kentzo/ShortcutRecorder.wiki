@@ -15,8 +15,8 @@ specified in the info file. Matching is done in the following order:
 
 1. [macOS appearance](https://developer.apple.com/documentation/appkit/nsappearance)
 2. [Accessibility](https://developer.apple.com/documentation/appkit/nsworkspace/1534227-accessibilitydisplayoptionsdidch)
-3. [Control Tint](https://developer.apple.com/documentation/appkit/nscontroltint)
 4. [Layout Direction](https://developer.apple.com/documentation/appkit/nsuserinterfacelayoutdirection)
+3. [Control Tint](https://developer.apple.com/documentation/appkit/nscontroltint)
 
 ### Resource Matching
 
