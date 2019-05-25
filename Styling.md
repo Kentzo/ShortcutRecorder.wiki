@@ -2,8 +2,6 @@ Work in Progress
 
 ***
 
-
-# At a Glance
 `SRRecorderControlStyle` can be used to load custom resources from the Application bundle. The `identifier` of Style is used to locate the `<identifier>-info.json` data asset. The info file describes components Style consists of. Each component corresponds to a given appearance setting such as Dark Mode, Color Tint (before 10.14), Accessibility, etc. Style considers the current system and application settings to select the best matching component.
 
 When it's time to actually lay out or draw the control, style loads and caches the best matching resources.
@@ -27,9 +25,6 @@ Format of the resource is
 `<identifier>[<components>]-<resource name>`
 
 where `<components>` consists of 0 or more `-` delimited strings.
-
-
-// Document in Progress
 
 ### Metrics
 
