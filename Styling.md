@@ -21,11 +21,13 @@ specified in the info file. Matching is done in the following order:
 Resource names are specified using the following grammar:
 
     <resource-name> ::= <identifier><components>-<name>
+
     <components> ::= <appearance-fragment> <accessibility-fragment> <layout-direction-fragment> <tint-fragment>
     <appearance-fragment> ::= "-aqua" | "-vibrantlight" | "-vibrantdark" | "-darkaqua" | ""
     <accessibility-fragment> ::= "-acc" | ""
     <layout-direction-fragment> ::= "-ltr" | "-lrt" | ""
     <tint-fragment> ::= "-blue" | "-graphite" | ""
+
     <identifier> ::= string
     <name> ::= string
 
