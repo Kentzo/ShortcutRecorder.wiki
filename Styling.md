@@ -9,7 +9,7 @@ When it's time to actually lay out or draw the control, style loads and caches t
 ### Lookup Order
 
 Before loading any resources, Style uses the current system settings to order the set of components
-specified in the info file. Matching is done in the following order:
+specified in the info file. Order of precedence:
 
 1. [macOS appearance](https://developer.apple.com/documentation/appkit/nsappearance)
 2. [Accessibility](https://developer.apple.com/documentation/appkit/nsworkspace/1534227-accessibilitydisplayoptionsdidch)
