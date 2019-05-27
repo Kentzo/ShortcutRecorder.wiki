@@ -16,15 +16,27 @@ specified in the info file. Matching is done in the following order:
 4. [Layout Direction](https://developer.apple.com/documentation/appkit/nsuserinterfacelayoutdirection)
 3. [Control Tint](https://developer.apple.com/documentation/appkit/nscontroltint)
 
-### Resource Matching
+### Name Matching
+
+Resource names are specified using the following grammar:
+
+    <resource-name> ::= <identifier><components>-<name>
+    <components> ::= <appearance-fragment> <accessibility-fragment> <layout-direction-fragment> <tint-fragment>
+    <appearance-fragment> ::= "-aqua" | "-vibrantlight" | "-vibrantdark" | "-darkaqua" | ""
+    <accessibility-fragment> ::= "-acc" | ""
+    <layout-direction-fragment> ::= "-ltr" | "-lrt" | ""
+    <tint-fragment> ::= "-blue" | "-graphite" | ""
+    <identifier> ::= string
+    <name> ::= string
+
+Examples are:
+
+* `sr-mojave-aqua-image.png`
+* `sr-mojave-darkaqua-acc-file.json`
+
+No actual parsing is ever done. Instead, specific names are constructed and looked up on-demand according to the info file.
 
 If resources for the same component are identical there is no need to duplicate them: Style will try to resolve each resource from the most specific component to the most general. The latter is always considered and does not need to be explicitly specified in the info file.
-
-Format of the resource is
-
-`<identifier>[<components>]-<resource name>`
-
-where `<components>` consists of 0 or more `-` delimited strings.
 
 ### Metrics
 
