@@ -33,6 +33,7 @@ Examples are:
 
 * `sr-mojave-aqua-image.png`
 * `sr-mojave-darkaqua-acc-file.json`
+* `sr-mojave-blue-valentine.jpeg`
 
 No actual parsing is ever done. Instead, specific names are constructed and looked up on-demand according to the info file.
 
