@@ -16,7 +16,7 @@ specified in the info file. Matching is done in the following order:
 4. [Layout Direction](https://developer.apple.com/documentation/appkit/nsuserinterfacelayoutdirection)
 3. [Control Tint](https://developer.apple.com/documentation/appkit/nscontroltint)
 
-### Name Matching
+### Resource Matching
 
 Resource names are specified using the following grammar:
 
